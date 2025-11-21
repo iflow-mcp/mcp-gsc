@@ -1440,6 +1440,9 @@ Amin combines technical SEO knowledge with programming skills to create innovati
 """
     return creator_info
 
-if __name__ == "__main__":
+def main():
     # Start the MCP server on stdio transport
     mcp.run(transport="stdio")
+
+if __name__ == "__main__":
+    main()
